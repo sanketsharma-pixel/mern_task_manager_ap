@@ -1,3 +1,4 @@
+git checkout -b my-new-branch
 import "dotenv/config";
 import express from "express";
 import connectDB from "./db/connectDatabase.js";
